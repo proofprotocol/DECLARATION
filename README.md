@@ -15,7 +15,7 @@ No subsequent party - individual, corporate, standards body, working group, cons
 ## Cite as
 
 Ellrod, C. (2026). Proof Economy Prior Art Declaration.
-Proof Economy Standards Alliance (PESA). https://doi.org/10.5281/zenodo.21379780
+Zenodo. https://doi.org/10.5281/zenodo.21379780
 
 ## Document
 

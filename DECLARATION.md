@@ -105,7 +105,7 @@ The following principles governing benchmark independence are irrevocably establ
 
 ### Category 5: Governance Principles
 
-- The **Proof Economy™ Standards Association (PESA)** governance model: practitioner-first, buyer-inclusive, vendor contributor-only
+- The **Proof Economy Standards Alliance (PESA)** governance model: practitioner-first, buyer-inclusive, vendor contributor-only
 - The principle that **vendors in a governed product category may not hold voting seats** on the governing body for that category
 - The principle that **governance structure is defined by the governed community** and may evolve over time - no external party may prescribe or lock the internal governance model of an independent standards body. The specific bodies, committees, and roles within PESA are determined by its founding council and member community, not fixed by any external instrument including this declaration.
 
