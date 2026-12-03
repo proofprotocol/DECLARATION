@@ -3,7 +3,7 @@
 **Issuer:** Craig Ellrod  
 **Date:** 2026-07-10  
 **Repository:** proofprotocol/declaration  
-**License:** Apache License 2.0 (Proof Protocol License 1.0, Part A). See LICENSE.md.
+**License:** Apache License 2.0 (Proof Protocol License 1.1, Part A6; later versions CC BY 4.0). See LICENSE.md.
 
 ---
 

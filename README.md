@@ -4,7 +4,7 @@
 
 **Issuer:** Craig Ellrod  
 **Date:** July 10, 2026  
-**License:** Apache License 2.0 (Proof Protocol License 1.0, Part A). See LICENSE.md.
+**License:** Apache License 2.0 (Proof Protocol License 1.1, Part A6; later versions CC BY 4.0). See LICENSE.md.
 
 ---
 
@@ -46,7 +46,7 @@ This declaration is independently timestamped by two sources at the moment of co
 
 ## License
 
-Apache License 2.0 (Proof Protocol License 1.0, Part A). Irrevocable. Redistributions must retain NOTICE attribution to Craig Ellrod. Earlier versions were published under CC BY 4.0 and remain irrevocably available; all versions are also licensed under Apache License 2.0.
+Apache License 2.0 (Proof Protocol License 1.1, Part A6; later versions CC BY 4.0). Irrevocable. Redistributions must retain NOTICE attribution to Craig Ellrod. Earlier versions were published under CC BY 4.0 and remain irrevocably available; all versions are also licensed under Apache License 2.0.
 
 
 ## Foundational Governance
